@@ -8,6 +8,8 @@ I am an NLP researcher and a recent M.Sc. graduate in Human-Centered Artificial 
 
 My research focuses on the **evaluation of large language models**, including their **safety**, **reasoning**, and **social and cultural behavior**. I build benchmarks that stress-test models in **realistic**, **multilingual**, and **value-laden** settings rather than in isolation. They cover outputs that are factually correct yet misleading, false-premise questions, framing and identity effects on reasoning, performative moral compliance, social norms, gender bias, and dehumanization.
 
+I mentor students on early research projects through [KhayyamLabs](https://khayyamlabs.vercel.app), an independent online lab. Students and prospective mentors are welcome to apply.
+
 ## Research Interests
 
 - **LLM Evaluation & Reasoning:** counterfactual reasoning, false-premise and multi-hop QA, framing effects in objective tasks
